@@ -1,9 +1,9 @@
 {
   "version": "2.0",
-  "pipeline_stage": "validated",
+  "pipeline_stage": "enriched",
   "title": "Castillos et al. 2023, m-sequence c-VEP, 40% amplitude depth: Burst c-VEP Based BCI: Optimizing stimulus design for enhanced classification with minimal calibration data and improved user experience",
-  "description": "EEG recordings from 12 healthy participants performing an offline 4-class reactive BCI task based on code-modulated visual evoked potentials (c-VEP). This subset contains the m-sequence condition at 40% amplitude depth, from a factorial study comparing burst and m-sequence codes at 100% and 40% modulation depth. The data support evaluation of CNN-based classification with minimal calibration data and the visual comfort of reduced-intensity stimuli.",
-  "methods_description": "32-channel EEG was recorded with a BrainProducts LiveAmp at 500 Hz (impedance below 25 kOhm). Participants attended to four cued disc targets flickering on a 60 Hz monitor; each trial had a 0.5 s cue, 2.2 s stimulation and 0.7 s inter-trial interval, with 15 blocks of 4 trials per condition. Preprocessing included average re-referencing, a 49.9-50.1 Hz IIR notch filter, epoching and baseline removal. Classification used a CNN with sliding windows for bitwise decoding.",
+  "description": "This dataset contains 32-channel EEG recordings from 12 healthy participants performing an offline 4-class reactive BCI task with code-modulated visual evoked potentials (c-VEP). This subset uses m-sequence stimulation at 40% amplitude depth, from a factorial design that also manipulated pattern (burst vs m-sequence) and amplitude (100% vs 40%). The data support evaluation of stimulus design for classification accuracy with minimal calibration data and improved visual comfort, using CNN-based bitwise decoding.",
+  "methods_description": "EEG was recorded with a BrainProducts LiveAmp (32 active electrodes, 500 Hz, impedance below 25 kOhm). Participants viewed four disc targets on a 60 Hz monitor. Each trial had a 0.5 s cue, 2.2 s stimulation and 0.7 s inter-trial interval, with 15 blocks of 4 trials per condition. Preprocessing included average re-referencing, a 49.9-50.1 Hz IIR notch filter, epoching and baseline removal. Classification used a CNN with sliding windows.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -20,32 +20,10 @@
   },
   "keywords": [
     {
-      "term": "EEG"
-    },
-    {
-      "term": "Brain-Computer Interfaces",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D062207"
-    },
-    {
-      "term": "Evoked Potentials, Visual",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D005074"
-    },
-    {
-      "term": "code-modulated VEP"
-    },
-    {
-      "term": "reactive BCI"
-    },
-    {
-      "term": "convolutional neural network"
+      "term": "burst c-VEP"
     },
     {
       "term": "amplitude depth reduction"
-    },
-    {
-      "term": "visual comfort"
     }
   ],
   "related_identifiers": [
@@ -86,17 +64,19 @@
     "eeg"
   ],
   "sizes": [
-    "338 MB (37 files)"
+    "504 MB (73 files)"
   ],
   "formats": [
-    ".bdf",
+    ".eeg",
     ".fdt",
     ".json",
     ".md",
     ".set",
     ".tsv",
+    ".vhdr",
+    ".vmrk",
     ".yaml",
     ".yml"
   ],
-  "source_hash": "c10dfec884e232ae849f6a1abbc260d83e97b91d57f333804178263cfd48744c"
+  "source_hash": "cd0b166de09abd0cc7e4bd82e9a2bf1d866a78686167be668252ff7371703890"
 }
